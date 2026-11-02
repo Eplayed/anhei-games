@@ -482,6 +482,15 @@ const bluePosts = [
 
   // ===== D2 暗黑破坏神2 重制版 最新蓝贴 =====
   {
+    id: 'bp-d2-24316567',
+    title: 'Diablo II: Resurrected Ladder Season 16',
+    summary: 'Ladder Season 16 launches November 13. Learn about the launch schedule, upcoming item changes, and more. ',
+    url: 'https://news.blizzard.com/en-us/article/24316567/diablo-ii-resurrected-ladder-season-16',
+    publishTime: '2026-10-31',
+    gameVersion: 'D2',
+    category: 'season'
+  },
+  {
     id: 'bp-d2-24297204',
     title: 'Diablo V: Forging the Next Era',
     summary: 'Diablo V arrives Spring 2029. Read on for the burning details revealed during our BlizzCon panel, including the next era’s darker vision of Sanctuary and the road ahead. ',
@@ -712,15 +721,6 @@ const bluePosts = [
     summary: 'Ladder Season 8 begins on August 23! Muster the might to liberate Sanctuary’s denizens from sinister influences as you race to Level 99. ',
     url: 'https://news.blizzard.com/en-us/article/24111638/diablo-ii-resurrected-ladder-season-8-has-concluded',
     publishTime: '2024-08-09',
-    gameVersion: 'D2',
-    category: 'patch'
-  },
-  {
-    id: 'bp-d2-24096018',
-    title: 'Diablo II: Resurrected Ladder Season 7 Has Concluded',
-    summary: 'Ladder Season 7 begins on May 23! Muster the might to liberate Sanctuary’s denizens from sinister influences and an untimely demise as you race to Level 99. ',
-    url: 'https://news.blizzard.com/en-us/article/24096018/diablo-ii-resurrected-ladder-season-7-has-concluded',
-    publishTime: '2024-05-24',
     gameVersion: 'D2',
     category: 'patch'
   }
