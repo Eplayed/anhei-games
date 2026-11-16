@@ -483,12 +483,12 @@ const bluePosts = [
   // ===== D2 暗黑破坏神2 重制版 最新蓝贴 =====
   {
     id: 'bp-d2-24315743',
-    title: 'Celebrate Diablo’s 30th Anniversary with Legacy of Terror',
-    summary: 'Celebrate Diablo’s 30th Anniversary in Diablo 2: Resurrected with Legacy of Terror, six days of Diablo Clones, Terrorized zones, buffs, discounts, and, of course, cows.\n',
-    url: 'https://news.blizzard.com/en-us/article/24315743/celebrate-diablos-30th-anniversary-with-legacy-of-terror',
-    publishTime: '2026-11-07',
+    title: '在“恐惧传承”中庆祝《暗黑破坏神》30周年',
+    summary: '',
+    url: 'https://d2.blizzard.cn/news/24315743/index.html',
+    publishTime: '2026-11-10',
     gameVersion: 'D2',
-    category: 'patch'
+    category: 'announcement'
   },
   {
     id: 'bp-d2-24316567',
@@ -662,15 +662,6 @@ const bluePosts = [
     category: 'announcement'
   },
   {
-    id: 'bp-d2-20251121',
-    title: '关于《暗黑破坏神2》重制版国服非赛季人物存档问题的修复公告',
-    summary: '',
-    url: 'https://d2.blizzard.cn/news/20251121/42929_1272408.html',
-    publishTime: '2025-11-21',
-    gameVersion: 'D2',
-    category: 'season'
-  },
-  {
     id: 'bp-d2-24245211',
     title: 'BLIZZCON 2026 SOLD OUT!',
     summary: 'Check out all that\'s in store and how you can secure your spot for BlizzCon 2026. ',
@@ -723,6 +714,15 @@ const bluePosts = [
     publishTime: '2024-12-06',
     gameVersion: 'D2',
     category: 'announcement'
+  },
+  {
+    id: 'bp-d2-24111638',
+    title: 'Diablo II: Resurrected Ladder Season 8 Has Concluded',
+    summary: 'Ladder Season 8 begins on August 23! Muster the might to liberate Sanctuary’s denizens from sinister influences as you race to Level 99. ',
+    url: 'https://news.blizzard.com/en-us/article/24111638/diablo-ii-resurrected-ladder-season-8-has-concluded',
+    publishTime: '2024-08-09',
+    gameVersion: 'D2',
+    category: 'patch'
   }
 ]
 
