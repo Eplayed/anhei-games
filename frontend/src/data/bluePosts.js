@@ -1,6 +1,15 @@
 const bluePosts = [
   // ===== D4 暗黑破坏神4 最新蓝贴 =====
   {
+    id: 'bp-d4-24315746',
+    title: 'Join our Next Developer Update Livestream',
+    summary: 'Tune in to our next Developer Update Livestream, which will cover the next season’s features. ',
+    url: 'https://news.blizzard.com/en-us/article/24315746/join-our-next-developer-update-livestream',
+    publishTime: '2026-11-19',
+    gameVersion: 'D4',
+    category: 'announcement'
+  },
+  {
     id: 'bp-d4-24302578',
     title: 'The 3.3.0 PTR: What You Need to Know',
     summary: 'Preview significant changes to War Plans, the new Horadric Items system, and more in the upcoming 3.3.0 PTR. ',
@@ -215,15 +224,6 @@ const bluePosts = [
     publishTime: '2026-04-01',
     gameVersion: 'D4',
     category: 'announcement'
-  },
-  {
-    id: 'bp-d4-24266869',
-    title: 'Diablo IV Patch Notes (2.6)',
-    summary: 'We will continually update this article with all patches the development team implements for Diablo IV. ',
-    url: 'https://news.blizzard.com/en-us/article/24266869/diablo-iv-patch-notes-2-6',
-    publishTime: '2026-03-20',
-    gameVersion: 'D4',
-    category: 'patch'
   },
 
   // ===== D3 暗黑破坏神3 最新蓝贴 =====
