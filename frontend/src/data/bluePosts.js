@@ -1,6 +1,24 @@
 const bluePosts = [
   // ===== D4 暗黑破坏神4 最新蓝贴 =====
   {
+    id: 'bp-d4-24316980',
+    title: '《暗黑破坏神 IV》补丁说明',
+    summary: '',
+    url: 'https://d4.blizzard.cn/news/24316980/index.html',
+    publishTime: '2026-11-25',
+    gameVersion: 'D4',
+    category: 'patch'
+  },
+  {
+    id: 'bp-d4-24316979',
+    title: '泰瑞尔之谋赛季12月2日开启，向邪恶发起新一轮攻势',
+    summary: '',
+    url: 'https://d4.blizzard.cn/news/24316979/index.html',
+    publishTime: '2026-11-25',
+    gameVersion: 'D4',
+    category: 'season'
+  },
+  {
     id: 'bp-d4-24315746',
     title: 'Join our Next Developer Update Livestream',
     summary: 'Tune in to our next Developer Update Livestream, which will cover the next season’s features. ',
@@ -20,9 +38,9 @@ const bluePosts = [
   },
   {
     id: 'bp-d4-24295395',
-    title: 'Diablo IV Patch Notes',
+    title: 'Diablo IV Patch Notes (3.2)',
     summary: 'We will continually update this article with all patches the development team implements for Diablo IV. ',
-    url: 'https://news.blizzard.com/en-us/article/24295395/diablo-iv-patch-notes',
+    url: 'https://news.blizzard.com/en-us/article/24295395/diablo-iv-patch-notes-3-2',
     publishTime: '2026-09-25',
     gameVersion: 'D4',
     category: 'patch'
@@ -110,21 +128,12 @@ const bluePosts = [
   },
   {
     id: 'bp-d4-24271884',
-    title: '携《暗黑破坏神 IV》暴雪嘉年华纪念典藏礼包，掀起地狱狂潮！',
-    summary: '',
-    url: 'https://d4.blizzard.cn/news/24271884/index.html',
-    publishTime: '2026-07-23',
+    title: 'Raise Hell with the Diablo IV BlizzCon Digital Bundle',
+    summary: 'Celebrate BlizzCon 2026 with the Diablo IV BlizzCon Digital Bundle, featuring devilishly fearsome rewards. ',
+    url: 'https://news.blizzard.com/en-us/article/24271884/raise-hell-with-the-diablo-iv-blizzcon-digital-bundle',
+    publishTime: '2026-07-22',
     gameVersion: 'D4',
     category: 'announcement'
-  },
-  {
-    id: 'bp-d4-24287406',
-    title: '《暗黑破坏神 IV》补丁说明',
-    summary: '',
-    url: 'https://d4.blizzard.cn/news/24287406/index.html',
-    publishTime: '2026-07-11',
-    gameVersion: 'D4',
-    category: 'patch'
   },
   {
     id: 'bp-d4-24268702',
@@ -134,6 +143,15 @@ const bluePosts = [
     publishTime: '2026-06-23',
     gameVersion: 'D4',
     category: 'season'
+  },
+  {
+    id: 'bp-d4-24287406',
+    title: 'Diablo IV Patch Notes (3.1)',
+    summary: 'We will continually update this article with all patches the development team implements for Diablo IV.',
+    url: 'https://news.blizzard.com/en-us/article/24287406/diablo-iv-patch-notes-3-1',
+    publishTime: '2026-06-23',
+    gameVersion: 'D4',
+    category: 'patch'
   },
   {
     id: 'bp-d4-24280283',
@@ -207,26 +225,17 @@ const bluePosts = [
     gameVersion: 'D4',
     category: 'announcement'
   },
-  {
-    id: 'bp-d4-24261474',
-    title: 'Lord of Hatred Developer Update Stream Announce Blog',
-    summary: 'Tune in to our next Developer Update Livestream, where we’ll showcase new content coming with the Lord of Hatred expansion. ',
-    url: 'https://news.blizzard.com/en-us/article/24261474/lord-of-hatred-developer-update-stream-announce-blog',
-    publishTime: '2026-04-16',
-    gameVersion: 'D4',
-    category: 'announcement'
-  },
-  {
-    id: 'bp-d4-24266794',
-    title: 'A Fowl Beast Rages',
-    summary: 'Please, heed our call to aid. This unlikely beast has destroyed our village. No one can stand against its avian fury. ',
-    url: 'https://news.blizzard.com/en-us/article/24266794/a-fowl-beast-rages',
-    publishTime: '2026-04-01',
-    gameVersion: 'D4',
-    category: 'announcement'
-  },
 
   // ===== D3 暗黑破坏神3 最新蓝贴 =====
+  {
+    id: 'bp-d3-24315748',
+    title: 'Season 41: Eternal Conflict',
+    summary: 'Diablo III Season 41 begins on December 18. Eradicate Hell\'s emissaries using powerful boons granted by the season theme, and more. ',
+    url: 'https://news.blizzard.com/en-us/article/24315748/season-41-eternal-conflict',
+    publishTime: '2026-11-28',
+    gameVersion: 'D3',
+    category: 'season'
+  },
   {
     id: 'bp-d3-24301510',
     title: '第 40 赛季：光明的呼唤',
@@ -467,15 +476,6 @@ const bluePosts = [
     summary: 'Our anniversary event is fast approaching! Prepare to face mysterious cultists and enter a portal into Diablo\'s past.',
     url: 'https://news.blizzard.com/en-us/article/24030420/the-darkening-of-tristram-returns-january-3-2024',
     publishTime: '2023-12-29',
-    gameVersion: 'D3',
-    category: 'announcement'
-  },
-  {
-    id: 'bp-d3-24031819',
-    title: 'Diablo III PTR 2.7.7 - Has Concluded',
-    summary: 'The Diablo III Patch 2.7.7 PTR begins on December 5 and lasts one week. Join us in testing the returning Rites of Sanctuary and Visions of Enmity Season Themes and balance changes for all Classes. ',
-    url: 'https://news.blizzard.com/en-us/article/24031819/diablo-iii-ptr-2-7-7-has-concluded',
-    publishTime: '2023-12-01',
     gameVersion: 'D3',
     category: 'announcement'
   },
