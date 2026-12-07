@@ -1,6 +1,15 @@
 const bluePosts = [
   // ===== D4 暗黑破坏神4 最新蓝贴 =====
   {
+    id: 'bp-d4-24316979',
+    title: '泰瑞尔之谋赛季现已开启，向邪恶发起新一轮攻势',
+    summary: '',
+    url: 'https://d4.blizzard.cn/news/24316979/index.html',
+    publishTime: '2026-12-02',
+    gameVersion: 'D4',
+    category: 'season'
+  },
+  {
     id: 'bp-d4-24316980',
     title: '《暗黑破坏神 IV》补丁说明',
     summary: '',
@@ -8,15 +17,6 @@ const bluePosts = [
     publishTime: '2026-11-25',
     gameVersion: 'D4',
     category: 'patch'
-  },
-  {
-    id: 'bp-d4-24316979',
-    title: '泰瑞尔之谋赛季12月2日开启，向邪恶发起新一轮攻势',
-    summary: '',
-    url: 'https://d4.blizzard.cn/news/24316979/index.html',
-    publishTime: '2026-11-25',
-    gameVersion: 'D4',
-    category: 'season'
   },
   {
     id: 'bp-d4-24315746',
