@@ -229,10 +229,10 @@ const bluePosts = [
   // ===== D3 暗黑破坏神3 最新蓝贴 =====
   {
     id: 'bp-d3-24315748',
-    title: 'Season 41: Eternal Conflict',
-    summary: 'Diablo III Season 41 begins on December 18. Eradicate Hell\'s emissaries using powerful boons granted by the season theme, and more. ',
-    url: 'https://news.blizzard.com/en-us/article/24315748/season-41-eternal-conflict',
-    publishTime: '2026-11-28',
+    title: '第41赛季：永恒之战12月18日开始',
+    summary: '',
+    url: 'https://d3.blizzard.cn/news/24315748/index.html',
+    publishTime: '2026-12-11',
     gameVersion: 'D3',
     category: 'season'
   },
@@ -390,15 +390,6 @@ const bluePosts = [
     category: 'announcement'
   },
   {
-    id: 'bp-d3-24166297',
-    title: '《暗黑破坏神III》国服技术测试将于4月16日开启',
-    summary: '',
-    url: 'https://d3.blizzard.cn/news/24166297/index.html',
-    publishTime: '2025-04-14',
-    gameVersion: 'D3',
-    category: 'announcement'
-  },
-  {
     id: 'bp-d3-24186408',
     title: 'Play Diablo III on Game Pass now!',
     summary: 'The legendary action-RPG is now available on Game Pass, including the original game and the Reaper of Souls expansion. ',
@@ -415,6 +406,15 @@ const bluePosts = [
     publishTime: '2025-03-11',
     gameVersion: 'D3',
     category: 'announcement'
+  },
+  {
+    id: 'bp-d3-24166297',
+    title: 'Season 34: Light’s Calling – Has Concluded',
+    summary: 'Diablo III Season 34 begins on January 31. Eradicate Hell’s emissaries using powerful boons granted by the season theme, and more. ',
+    url: 'https://news.blizzard.com/en-us/article/24166297/season-34-lights-calling-has-concluded',
+    publishTime: '2025-01-10',
+    gameVersion: 'D3',
+    category: 'patch'
   },
   {
     id: 'bp-d3-24167110',
@@ -481,6 +481,15 @@ const bluePosts = [
   },
 
   // ===== D2 暗黑破坏神2 重制版 最新蓝贴 =====
+  {
+    id: 'bp-d2-24317685',
+    title: '“恐惧二十二夜”活动12月16日开放',
+    summary: '',
+    url: 'https://d2.blizzard.cn/news/24317685/index.html',
+    publishTime: '2026-12-11',
+    gameVersion: 'D2',
+    category: 'event'
+  },
   {
     id: 'bp-d2-24315743',
     title: '在“恐惧传承”中庆祝《暗黑破坏神》30周年',
@@ -651,15 +660,6 @@ const bluePosts = [
     publishTime: '2025-12-17',
     gameVersion: 'D2',
     category: 'event'
-  },
-  {
-    id: 'bp-d2-20251027',
-    title: '《暗黑破坏神II》重制版国服环境净化处罚公告（12月16日更新）',
-    summary: '',
-    url: 'https://d2.blizzard.cn/news/20251027/42929_1267224.html',
-    publishTime: '2025-12-02',
-    gameVersion: 'D2',
-    category: 'announcement'
   },
   {
     id: 'bp-d2-24245211',
