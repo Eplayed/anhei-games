@@ -1,6 +1,15 @@
 const bluePosts = [
   // ===== D4 暗黑破坏神4 最新蓝贴 =====
   {
+    id: 'bp-d4-24322563',
+    title: '12月23日至1月6日 准备直面黑冬节',
+    summary: '',
+    url: 'https://d4.blizzard.cn/news/24322563/index.html',
+    publishTime: '2026-12-18',
+    gameVersion: 'D4',
+    category: 'announcement'
+  },
+  {
     id: 'bp-d4-24316979',
     title: '泰瑞尔之谋赛季现已开启，向邪恶发起新一轮攻势',
     summary: '',
@@ -64,15 +73,6 @@ const bluePosts = [
     category: 'announcement'
   },
   {
-    id: 'bp-d4-24295385',
-    title: '神性魔牛哞菲斯托社区挑战现已开启',
-    summary: '',
-    url: 'https://d4.blizzard.cn/news/24295385/index.html',
-    publishTime: '2026-09-13',
-    gameVersion: 'D4',
-    category: 'announcement'
-  },
-  {
     id: 'bp-d4-24295394',
     title: '地狱遗赠赛季现已开启，共庆《暗黑破坏神》30周年',
     summary: '',
@@ -86,6 +86,15 @@ const bluePosts = [
     title: 'Diablo V: Forging the Next Era',
     summary: 'Diablo V arrives Spring 2029. Read on for the burning details revealed during our BlizzCon panel, including the next era’s darker vision of Sanctuary and the road ahead. ',
     url: 'https://news.blizzard.com/en-us/article/24297204/diablo-v-forging-the-next-era',
+    publishTime: '2026-09-12',
+    gameVersion: 'D4',
+    category: 'announcement'
+  },
+  {
+    id: 'bp-d4-24295385',
+    title: 'The Divine Bovine Community Challenge',
+    summary: 'Gather your herd and band together to take down Moophisto. End his Mad Cow rage to unlock a reward for all who oppose his reign of udder chaos. ',
+    url: 'https://news.blizzard.com/en-us/article/24295385/the-divine-bovine-community-challenge',
     publishTime: '2026-09-12',
     gameVersion: 'D4',
     category: 'announcement'
@@ -215,15 +224,6 @@ const bluePosts = [
     publishTime: '2026-04-23',
     gameVersion: 'D4',
     category: 'patch'
-  },
-  {
-    id: 'bp-d4-24264017',
-    title: 'New Tales: On Nightmare’s Wings',
-    summary: 'Devour these tales of nightmares as three iconic characters battle their most treacherous foes: their own doubts and fears. ',
-    url: 'https://news.blizzard.com/en-us/article/24264017/new-tales-on-nightmares-wings',
-    publishTime: '2026-04-17',
-    gameVersion: 'D4',
-    category: 'announcement'
   },
 
   // ===== D3 暗黑破坏神3 最新蓝贴 =====
