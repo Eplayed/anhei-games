@@ -228,6 +228,15 @@ const bluePosts = [
 
   // ===== D3 暗黑破坏神3 最新蓝贴 =====
   {
+    id: 'bp-d3-24322562',
+    title: 'The Darkening of Tristram Returns December 31, 2026',
+    summary: 'Our anniversary event is fast approaching! Prepare to face mysterious cultists and enter into Diablo’s past. ',
+    url: 'https://news.blizzard.com/en-us/article/24322562/the-darkening-of-tristram-returns-december-31-2026',
+    publishTime: '2026-12-23',
+    gameVersion: 'D3',
+    category: 'announcement'
+  },
+  {
     id: 'bp-d3-24315748',
     title: '第41赛季：永恒之战12月18日开始',
     summary: '',
@@ -469,15 +478,6 @@ const bluePosts = [
     publishTime: '2024-01-05',
     gameVersion: 'D3',
     category: 'season'
-  },
-  {
-    id: 'bp-d3-24030420',
-    title: 'The Darkening of Tristram Returns January 3, 2024!',
-    summary: 'Our anniversary event is fast approaching! Prepare to face mysterious cultists and enter a portal into Diablo\'s past.',
-    url: 'https://news.blizzard.com/en-us/article/24030420/the-darkening-of-tristram-returns-january-3-2024',
-    publishTime: '2023-12-29',
-    gameVersion: 'D3',
-    category: 'announcement'
   },
 
   // ===== D2 暗黑破坏神2 重制版 最新蓝贴 =====
